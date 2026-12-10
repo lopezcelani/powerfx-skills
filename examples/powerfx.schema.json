@@ -1,0 +1,32 @@
+{
+  "symbols": {
+    "Threshold": "Decimal",
+    "Order": {
+      "type": "Record",
+      "fields": {
+        "Total": "Decimal",
+        "Lines": {
+          "type": "Table",
+          "fields": {
+            "Sku": "Text",
+            "Qty": "Number"
+          }
+        },
+        "Status": {
+          "type": "OptionSet",
+          "options": ["Draft", "Open", "Submitted"]
+        }
+      }
+    },
+    "Status": {
+      "type": "OptionSet",
+      "options": ["Draft", "Open", "Submitted"]
+    },
+    "ThisItem": {
+      "type": "Record",
+      "fields": {
+        "Price": "Number"
+      }
+    }
+  }
+}

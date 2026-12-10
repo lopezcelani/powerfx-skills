@@ -1,0 +1,15 @@
+# OS / editor noise
+.DS_Store
+Thumbs.db
+.vscode/
+
+# Local assistant state
+.claude/
+.opencode/
+*.local.json
+
+# Project schemas and generated output stay out of the skill repo
+/powerfx.schema.json
+dist/
+bin/
+obj/
